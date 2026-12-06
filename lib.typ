@@ -4,13 +4,13 @@
   paper-size: "a4",
   fonts: "New Computer Modern",
   language: "EN",
-  institute: none,
-  author: none,
+  // institute: none,
+  author: "",
   contact-details: none,
   exam-name: none,
   subject-label: "Subject",
   subject: none,
-  marks-label: "Full Marks",
+  marks-label: "Max. Marks",
   marks: none,
   class-label: "Class",
   class: none,
@@ -20,7 +20,7 @@
 ) = {
   // Document metadata
   set document(
-    title: [#subject - #class],
+    title: [#class - #subject],
     author: author,
     date: auto,
   )
@@ -49,7 +49,7 @@
   )
 
   // Numbered list style
-  set enum(numbering: "1.i)")
+  set enum(numbering: "1.a)")
 
   // Text settings
   set text(
