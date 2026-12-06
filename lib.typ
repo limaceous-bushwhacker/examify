@@ -6,7 +6,7 @@
   language: "EN",
   // institute: none,
   author: "",
-  contact-details: none,
+  // contact-details: none,
   exam-name: none,
   subject-label: "Subject",
   subject: none,
